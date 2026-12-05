@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Matt
 
-<!--
-**lilmikeycarson67/lilmikeycarson67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in sales and service for K-12 and local government customers in Oklahoma, and I co-own a ballet studio. I build small tools for my family and the studio, mostly with Grok Bot agents.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Huntchores**: a chore app the family uses from an iPhone home screen.
+- **Pounce**: a scorekeeper for Nerts at game night. Live at https://pounce.plainslabs.com
+- **Studio ONE50 dashboard**: a private dashboard for our dance studio.
+- **Nutcracker program**: the live program and cue sheet for the studio's show. https://program.dancestudio150.com
+- **Family hub**: a private login for weekly meals and family apps.
+- **Agent fleet**: Grok Bot agents that help with calendar, meals, books, and design work.
+
+The code for these apps is private because it serves my family and the studio. I'm glad to give a reviewer read access or a live walkthrough.
