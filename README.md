@@ -1,14 +1,14 @@
 # Hi, I'm Matt
 
-I work in sales and service for K-12 and local government customers in Oklahoma, and I co-own a ballet studio. I build small tools for my family and the studio, mostly with Grok Bot agents.
+I sell technology to K-12 schools and local governments in Oklahoma, and I build software products with AI agents.
 
 ## What I'm building
 
-- **Chores app**: a chore app the family uses from an iPhone home screen.
-- **Pounce**: a scorekeeper for Nerts at game night. Live at https://pounce.plainslabs.com
-- **Studio dashboard**: a private dashboard for a dance studio.
-- **Nutcracker program**: the live program and cue sheet for the studio's show. https://program.dancestudio150.com
-- **Family hub**: a private login for weekly meals and family apps.
-- **Agent fleet**: Grok Bot agents that help with calendar, meals, books, and design work.
+- **Interactive performance programs**: online, interactive programs that replace paper playbills for children's and professional performances. Audiences scan a QR code to see the cast, scenes, and show details on their phones, and the backstage crew works from a synced digital cue sheet.
+- **Chores app**: a home-screen app that turns household chores into checklists. Kids check off each step with photo proof, and parents approve the work and track allowance.
+- **Studio dashboard**: an operations dashboard for small arts studios that brings families and billing into one place.
+- **Pounce**: a scorekeeper for the card game Nerts that tracks every round for the whole table. Live at https://pounce.plainslabs.com
+- **Family hub**: a private home base for meal plans, recipes scaled to your household, and everyday family apps.
+- **Agent fleet**: a team of more than 20 AI agents that run my calendar, meal planning, bookkeeping, design, and customer prep.
 
-The code for these apps is private because it serves my family and the studio. I'm glad to give a reviewer read access or a live walkthrough.
+The source stays private while these are in daily use. I'm happy to give reviewers read access or a live walkthrough.
